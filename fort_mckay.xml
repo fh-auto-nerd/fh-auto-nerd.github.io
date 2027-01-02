@@ -4,20 +4,20 @@
    <dateTime name="xmlCreation" zone="UTC" UTCOffset="0">
       <year>2027</year>
       <month name="January">01</month>
-      <day name="Friday">01</day>
+      <day name="Saturday">02</day>
       <hour>01</hour>
-      <minute>00</minute>
-      <timeStamp>20270101010030</timeStamp>
-      <textSummary>Friday January 01, 2027 at 01:00 UTC</textSummary>
+      <minute>01</minute>
+      <timeStamp>20270102010106</timeStamp>
+      <textSummary>Saturday January 02, 2027 at 01:01 UTC</textSummary>
    </dateTime>
    <dateTime name="xmlCreation" zone="ABT" UTCOffset="-6">
-      <year>2026</year>
-      <month name="December">12</month>
-      <day name="Thursday">31</day>
+      <year>2027</year>
+      <month name="January">01</month>
+      <day name="Friday">01</day>
       <hour>19</hour>
-      <minute>00</minute>
-      <timeStamp>20261231190030</timeStamp>
-      <textSummary>Thursday December 31, 2026 at 19:00 ABT</textSummary>
+      <minute>01</minute>
+      <timeStamp>20270101190106</timeStamp>
+      <textSummary>Friday January 01, 2027 at 19:01 ABT</textSummary>
    </dateTime>
    <location>
       <continent>North America</continent>
@@ -26,59 +26,80 @@
       <name code="s0000523" lat="57.04N" lon="111.62W">Mildred Lake</name>
       <region>R.M. of Wood Buffalo near Fort MacKay and Wallace Creek</region>
    </location>
-   <warnings/>
+   <warnings>
+      <event type="warning" alertColourLevel="yellow" description="YELLOW WARNING - SNOWFALL" expiryTime="20270102131555" url="https://weather.gc.ca/warnings/report_e.html?abrm296#2035530941933191609202612310519">
+         <dateTime name="eventIssue" zone="UTC" UTCOffset="0">
+            <year>2027</year>
+            <month name="January">01</month>
+            <day name="Friday">01</day>
+            <hour>21</hour>
+            <minute>15</minute>
+            <timeStamp>20270101211555</timeStamp>
+            <textSummary>Friday January 01, 2027 at 21:15 UTC</textSummary>
+         </dateTime>
+         <dateTime name="eventIssue" zone="ABT" UTCOffset="-6">
+            <year>2027</year>
+            <month name="January">01</month>
+            <day name="Friday">01</day>
+            <hour>15</hour>
+            <minute>15</minute>
+            <timeStamp>20270101151555</timeStamp>
+            <textSummary>Friday January 01, 2027 at 15:15 ABT</textSummary>
+         </dateTime>
+      </event>
+   </warnings>
    <currentConditions>
       <station code="wmx" lat="57.04N" lon="111.56W">Mildred Lake</station>
       <dateTime name="observation" zone="UTC" UTCOffset="0">
          <year>2027</year>
          <month name="January">01</month>
-         <day name="Friday">01</day>
+         <day name="Saturday">02</day>
          <hour>01</hour>
          <minute>00</minute>
-         <timeStamp>20270101010000</timeStamp>
-         <textSummary>Friday January 01, 2027 at 01:00 UTC</textSummary>
+         <timeStamp>20270102010000</timeStamp>
+         <textSummary>Saturday January 02, 2027 at 01:00 UTC</textSummary>
       </dateTime>
       <dateTime name="observation" zone="ABT" UTCOffset="-6">
-         <year>2026</year>
-         <month name="December">12</month>
-         <day name="Thursday">31</day>
+         <year>2027</year>
+         <month name="January">01</month>
+         <day name="Friday">01</day>
          <hour>19</hour>
          <minute>00</minute>
-         <timeStamp>20261231190000</timeStamp>
-         <textSummary>Thursday December 31, 2026 at 19:00 ABT</textSummary>
+         <timeStamp>20270101190000</timeStamp>
+         <textSummary>Friday January 01, 2027 at 19:00 ABT</textSummary>
       </dateTime>
       <condition></condition>
       <iconCode format="gif"/>
-      <temperature unitType="metric" units="C" qaValue="100">-7.9</temperature>
-      <dewpoint unitType="metric" units="C">-9.1</dewpoint>
-      <windChill unitType="metric" qaValue="100">-11</windChill>
-      <pressure unitType="metric" units="kPa" change="0.04" tendency="rising">100.9</pressure>
-      <relativeHumidity units="%" qaValue="100">91</relativeHumidity>
+      <temperature unitType="metric" units="C" qaValue="100">-7.7</temperature>
+      <dewpoint unitType="metric" units="C">-8.6</dewpoint>
+      <windChill unitType="metric" qaValue="100">-12</windChill>
+      <pressure unitType="metric" units="kPa" change="0.03" tendency="rising">101.1</pressure>
+      <relativeHumidity units="%" qaValue="100">93</relativeHumidity>
       <wind>
-         <speed unitType="metric" units="km/h" qaValue="100">5</speed>
+         <speed unitType="metric" units="km/h" qaValue="100">9</speed>
          <gust unitType="metric" units="km/h"></gust>
-         <direction qaValue="100">NW</direction>
-         <bearing units="degrees" qaValue="100">320.2</bearing>
+         <direction qaValue="100">S</direction>
+         <bearing units="degrees" qaValue="100">185.0</bearing>
       </wind>
    </currentConditions>
    <forecastGroup>
       <dateTime name="forecastIssue" zone="UTC" UTCOffset="0">
-         <year>2026</year>
-         <month name="December">12</month>
-         <day name="Thursday">31</day>
-         <hour>22</hour>
-         <minute>00</minute>
-         <timeStamp>20261231220000</timeStamp>
-         <textSummary>Thursday December 31, 2026 at 22:00 UTC</textSummary>
+         <year>2027</year>
+         <month name="January">01</month>
+         <day name="Saturday">02</day>
+         <hour>00</hour>
+         <minute>20</minute>
+         <timeStamp>20270102002000</timeStamp>
+         <textSummary>Saturday January 02, 2027 at 00:20 UTC</textSummary>
       </dateTime>
       <dateTime name="forecastIssue" zone="ABT" UTCOffset="-6">
-         <year>2026</year>
-         <month name="December">12</month>
-         <day name="Thursday">31</day>
-         <hour>16</hour>
-         <minute>00</minute>
-         <timeStamp>20261231160000</timeStamp>
-         <textSummary>Thursday December 31, 2026 at 16:00 ABT</textSummary>
+         <year>2027</year>
+         <month name="January">01</month>
+         <day name="Friday">01</day>
+         <hour>18</hour>
+         <minute>20</minute>
+         <timeStamp>20270101182000</timeStamp>
+         <textSummary>Friday January 01, 2027 at 18:20 ABT</textSummary>
       </dateTime>
       <regionalNormals>
          <textSummary>Low minus 24. High minus 14.</textSummary>
@@ -86,110 +107,10 @@
          <temperature unitType="metric" units="C" class="low">-24</temperature>
       </regionalNormals>
       <forecast>
-         <period textForecastName="Tonight">Thursday night</period>
-         <textSummary>Cloudy. Snow at times heavy beginning late this evening. Local amount 5 to 10 cm. Wind up to 15 km/h. Temperature steady near minus 7. Wind chill near minus 14.</textSummary>
+         <period textForecastName="Tonight">Friday night</period>
+         <textSummary>Periods of snow ending before morning then cloudy. Local amount 2 to 4 cm. Wind up to 15 km/h. Low minus 11. Wind chill minus 12 this evening and minus 18 overnight.</textSummary>
          <cloudPrecip>
-            <textSummary>Cloudy. Snow at times heavy beginning late this evening.</textSummary>
-         </cloudPrecip>
-         <abbreviatedForecast>
-            <iconCode format="gif">18</iconCode>
-            <pop units="%"></pop>
-            <textSummary>Snow at times heavy</textSummary>
-         </abbreviatedForecast>
-         <temperatures>
-            <textSummary>Temperature steady near minus 7.</textSummary>
-            <temperature unitType="metric" units="C" class="low">-7</temperature>
-         </temperatures>
-         <winds>
-            <textSummary>Wind up to 15 km/h.</textSummary>
-            <wind index="1" rank="major">
-               <speed unitType="metric" units="km/h">15</speed>
-               <gust unitType="metric" units="km/h">00</gust>
-               <direction>E</direction>
-               <bearing units="degrees">09</bearing>
-            </wind>
-            <wind index="2" rank="major">
-               <speed unitType="metric" units="km/h">15</speed>
-               <gust unitType="metric" units="km/h">00</gust>
-               <direction>N</direction>
-               <bearing units="degrees">36</bearing>
-            </wind>
-            <wind index="3" rank="minor">
-               <speed unitType="metric" units="km/h">15</speed>
-               <gust unitType="metric" units="km/h">00</gust>
-               <direction>W</direction>
-               <bearing units="degrees">27</bearing>
-            </wind>
-         </winds>
-         <precipitation>
-            <textSummary>Local amount 5 to 10 cm.</textSummary>
-            <precipType start="28" end="36">snow</precipType>
-            <accumulation>
-               <name>snow</name>
-               <amount unitType="metric" units="cm">8</amount>
-            </accumulation>
-         </precipitation>
-         <snowLevel/>
-         <windChill>
-            <textSummary>Wind chill near minus 14.</textSummary>
-            <calculated unitType="metric" class="near">-14</calculated>
-            <frostbite></frostbite>
-         </windChill>
-         <relativeHumidity units="%">85</relativeHumidity>
-         <humidex/>
-      </forecast>
-      <forecast>
-         <period textForecastName="Friday">Friday</period>
-         <textSummary>Snow at times heavy. Local amount 5 cm. Wind up to 15 km/h. Temperature steady near minus 7. Wind chill near minus 14.</textSummary>
-         <cloudPrecip>
-            <textSummary>Snow at times heavy.</textSummary>
-         </cloudPrecip>
-         <abbreviatedForecast>
-            <iconCode format="gif">18</iconCode>
-            <pop units="%"></pop>
-            <textSummary>Snow at times heavy</textSummary>
-         </abbreviatedForecast>
-         <temperatures>
-            <textSummary>Temperature steady near minus 7.</textSummary>
-            <temperature unitType="metric" units="C" class="high">-7</temperature>
-         </temperatures>
-         <winds>
-            <textSummary>Wind up to 15 km/h.</textSummary>
-            <wind index="1" rank="major">
-               <speed unitType="metric" units="km/h">15</speed>
-               <gust unitType="metric" units="km/h">00</gust>
-               <direction>W</direction>
-               <bearing units="degrees">27</bearing>
-            </wind>
-            <wind index="2" rank="major">
-               <speed unitType="metric" units="km/h">15</speed>
-               <gust unitType="metric" units="km/h">00</gust>
-               <direction>SW</direction>
-               <bearing units="degrees">22</bearing>
-            </wind>
-         </winds>
-         <precipitation>
-            <textSummary>Local amount 5 cm.</textSummary>
-            <precipType start="36" end="48">snow</precipType>
-            <accumulation>
-               <name>snow</name>
-               <amount unitType="metric" units="cm">5</amount>
-            </accumulation>
-         </precipitation>
-         <snowLevel/>
-         <windChill>
-            <textSummary>Wind chill near minus 14.</textSummary>
-            <calculated unitType="metric" class="near">-14</calculated>
-            <frostbite></frostbite>
-         </windChill>
-         <relativeHumidity units="%">90</relativeHumidity>
-         <humidex/>
-      </forecast>
-      <forecast>
-         <period textForecastName="Friday night">Friday night</period>
-         <textSummary>Periods of snow ending near midnight then clearing. Wind up to 15 km/h. Low minus 9. Wind chill near minus 16.</textSummary>
-         <cloudPrecip>
-            <textSummary>Periods of snow ending near midnight then clearing.</textSummary>
+            <textSummary>Periods of snow ending before morning then cloudy.</textSummary>
          </cloudPrecip>
          <abbreviatedForecast>
             <iconCode format="gif">16</iconCode>
@@ -197,8 +118,8 @@
             <textSummary>Periods of snow</textSummary>
          </abbreviatedForecast>
          <temperatures>
-            <textSummary>Low minus 9.</textSummary>
-            <temperature unitType="metric" units="C" class="low">-9</temperature>
+            <textSummary>Low minus 11.</textSummary>
+            <temperature unitType="metric" units="C" class="low">-11</temperature>
          </temperatures>
          <winds>
             <textSummary>Wind up to 15 km/h.</textSummary>
@@ -210,76 +131,115 @@
             </wind>
          </winds>
          <precipitation>
-            <textSummary/>
-            <precipType start="48" end="54">snow</precipType>
+            <textSummary>Local amount 2 to 4 cm.</textSummary>
+            <precipType start="-2" end="10">snow</precipType>
+            <accumulation>
+               <name>snow</name>
+               <amount unitType="metric" units="cm">3</amount>
+            </accumulation>
          </precipitation>
          <snowLevel/>
          <windChill>
-            <textSummary>Wind chill near minus 16.</textSummary>
-            <calculated unitType="metric" class="near">-16</calculated>
+            <textSummary>Wind chill minus 12 this evening and minus 18 overnight.</textSummary>
+            <calculated index="1" unitType="metric" class="evening">-12</calculated>
+            <calculated index="2" unitType="metric" class="overnight">-18</calculated>
+            <frostbite></frostbite>
+         </windChill>
+         <relativeHumidity units="%">90</relativeHumidity>
+         <humidex/>
+      </forecast>
+      <forecast>
+         <period textForecastName="Saturday">Saturday</period>
+         <textSummary>Clearing in the morning. Wind up to 15 km/h. High minus 5. Wind chill minus 18 in the morning and minus 11 in the afternoon.</textSummary>
+         <cloudPrecip>
+            <textSummary>Clearing in the morning.</textSummary>
+         </cloudPrecip>
+         <abbreviatedForecast>
+            <iconCode format="gif">01</iconCode>
+            <pop units="%"></pop>
+            <textSummary>Mainly sunny</textSummary>
+         </abbreviatedForecast>
+         <temperatures>
+            <textSummary>High minus 5.</textSummary>
+            <temperature unitType="metric" units="C" class="high">-5</temperature>
+         </temperatures>
+         <winds>
+            <textSummary>Wind up to 15 km/h.</textSummary>
+            <wind index="1" rank="major">
+               <speed unitType="metric" units="km/h">15</speed>
+               <gust unitType="metric" units="km/h">00</gust>
+               <direction>SE</direction>
+               <bearing units="degrees">14</bearing>
+            </wind>
+         </winds>
+         <precipitation>
+            <textSummary/>
+            <precipType start="" end=""/>
+         </precipitation>
+         <snowLevel/>
+         <windChill>
+            <textSummary>Wind chill minus 18 in the morning and minus 11 in the afternoon.</textSummary>
+            <calculated index="1" unitType="metric" class="morning">-18</calculated>
+            <calculated index="2" unitType="metric" class="afternoon">-11</calculated>
             <frostbite></frostbite>
          </windChill>
          <relativeHumidity units="%">85</relativeHumidity>
          <humidex/>
       </forecast>
       <forecast>
-         <period textForecastName="Saturday">Saturday</period>
-         <textSummary>Sunny. High minus 5.</textSummary>
-         <cloudPrecip>
-            <textSummary>Sunny.</textSummary>
-         </cloudPrecip>
-         <abbreviatedForecast>
-            <iconCode format="gif">00</iconCode>
-            <pop units="%"></pop>
-            <textSummary>Sunny</textSummary>
-         </abbreviatedForecast>
-         <temperatures>
-            <textSummary>High minus 5.</textSummary>
-            <temperature unitType="metric" units="C" class="high">-5</temperature>
-         </temperatures>
-         <winds/>
-         <precipitation>
-            <textSummary/>
-            <precipType start="" end=""/>
-         </precipitation>
-         <windChill/>
-         <relativeHumidity units="%">85</relativeHumidity>
-         <humidex/>
-      </forecast>
-      <forecast>
          <period textForecastName="Saturday night">Saturday night</period>
-         <textSummary>Cloudy. Low minus 10.</textSummary>
+         <textSummary>Partly cloudy. Snow beginning overnight. Wind up to 15 km/h. Low minus 12. Wind chill minus 13 in the evening and minus 18 overnight.</textSummary>
          <cloudPrecip>
-            <textSummary>Cloudy.</textSummary>
+            <textSummary>Partly cloudy. Snow beginning overnight.</textSummary>
          </cloudPrecip>
          <abbreviatedForecast>
-            <iconCode format="gif">10</iconCode>
+            <iconCode format="gif">17</iconCode>
             <pop units="%"></pop>
-            <textSummary>Cloudy</textSummary>
+            <textSummary>Snow</textSummary>
          </abbreviatedForecast>
          <temperatures>
-            <textSummary>Low minus 10.</textSummary>
-            <temperature unitType="metric" units="C" class="low">-10</temperature>
+            <textSummary>Low minus 12.</textSummary>
+            <temperature unitType="metric" units="C" class="low">-12</temperature>
          </temperatures>
-         <winds/>
+         <winds>
+            <textSummary>Wind up to 15 km/h.</textSummary>
+            <wind index="1" rank="major">
+               <speed unitType="metric" units="km/h">15</speed>
+               <gust unitType="metric" units="km/h">00</gust>
+               <direction>SE</direction>
+               <bearing units="degrees">14</bearing>
+            </wind>
+            <wind index="2" rank="major">
+               <speed unitType="metric" units="km/h">10</speed>
+               <gust unitType="metric" units="km/h">00</gust>
+               <direction>SE</direction>
+               <bearing units="degrees">14</bearing>
+            </wind>
+         </winds>
          <precipitation>
             <textSummary/>
-            <precipType start="" end=""/>
+            <precipType start="33" end="36">snow</precipType>
          </precipitation>
-         <windChill/>
-         <relativeHumidity units="%">80</relativeHumidity>
+         <snowLevel/>
+         <windChill>
+            <textSummary>Wind chill minus 13 in the evening and minus 18 overnight.</textSummary>
+            <calculated index="1" unitType="metric" class="evening">-13</calculated>
+            <calculated index="2" unitType="metric" class="overnight">-18</calculated>
+            <frostbite></frostbite>
+         </windChill>
+         <relativeHumidity units="%">100</relativeHumidity>
          <humidex/>
       </forecast>
       <forecast>
          <period textForecastName="Sunday">Sunday</period>
-         <textSummary>Cloudy with 30 percent chance of flurries. High minus 7.</textSummary>
+         <textSummary>Periods of snow. High minus 7.</textSummary>
          <cloudPrecip>
-            <textSummary>Cloudy with 30 percent chance of flurries.</textSummary>
+            <textSummary>Periods of snow.</textSummary>
          </cloudPrecip>
          <abbreviatedForecast>
             <iconCode format="gif">16</iconCode>
-            <pop units="%">30</pop>
-            <textSummary>Chance of flurries</textSummary>
+            <pop units="%"></pop>
+            <textSummary>Periods of snow</textSummary>
          </abbreviatedForecast>
          <temperatures>
             <textSummary>High minus 7.</textSummary>
@@ -288,15 +248,15 @@
          <winds/>
          <precipitation>
             <textSummary/>
-            <precipType start="84" end="90">snow</precipType>
+            <precipType start="60" end="66">snow</precipType>
          </precipitation>
          <windChill/>
-         <relativeHumidity units="%">75</relativeHumidity>
+         <relativeHumidity units="%">100</relativeHumidity>
          <humidex/>
       </forecast>
       <forecast>
          <period textForecastName="Sunday night">Sunday night</period>
-         <textSummary>Cloudy. Low minus 10.</textSummary>
+         <textSummary>Cloudy. Low minus 9.</textSummary>
          <cloudPrecip>
             <textSummary>Cloudy.</textSummary>
          </cloudPrecip>
@@ -306,8 +266,8 @@
             <textSummary>Cloudy</textSummary>
          </abbreviatedForecast>
          <temperatures>
-            <textSummary>Low minus 10.</textSummary>
-            <temperature unitType="metric" units="C" class="low">-10</temperature>
+            <textSummary>Low minus 9.</textSummary>
+            <temperature unitType="metric" units="C" class="low">-9</temperature>
          </temperatures>
          <winds/>
          <precipitation>
@@ -315,7 +275,7 @@
             <precipType start="" end=""/>
          </precipitation>
          <windChill/>
-         <relativeHumidity units="%">70</relativeHumidity>
+         <relativeHumidity units="%">80</relativeHumidity>
          <humidex/>
       </forecast>
       <forecast>
@@ -344,18 +304,18 @@
       </forecast>
       <forecast>
          <period textForecastName="Monday night">Monday night</period>
-         <textSummary>Cloudy periods. Low minus 14.</textSummary>
+         <textSummary>Cloudy. Low minus 10.</textSummary>
          <cloudPrecip>
-            <textSummary>Cloudy periods.</textSummary>
+            <textSummary>Cloudy.</textSummary>
          </cloudPrecip>
          <abbreviatedForecast>
-            <iconCode format="gif">32</iconCode>
+            <iconCode format="gif">10</iconCode>
             <pop units="%"></pop>
-            <textSummary>Cloudy periods</textSummary>
+            <textSummary>Cloudy</textSummary>
          </abbreviatedForecast>
          <temperatures>
-            <textSummary>Low minus 14.</textSummary>
-            <temperature unitType="metric" units="C" class="low">-14</temperature>
+            <textSummary>Low minus 10.</textSummary>
+            <temperature unitType="metric" units="C" class="low">-10</temperature>
          </temperatures>
          <winds/>
          <precipitation>
@@ -368,18 +328,18 @@
       </forecast>
       <forecast>
          <period textForecastName="Tuesday">Tuesday</period>
-         <textSummary>A mix of sun and cloud. High minus 9.</textSummary>
+         <textSummary>Cloudy. High minus 8.</textSummary>
          <cloudPrecip>
-            <textSummary>A mix of sun and cloud.</textSummary>
+            <textSummary>Cloudy.</textSummary>
          </cloudPrecip>
          <abbreviatedForecast>
-            <iconCode format="gif">02</iconCode>
+            <iconCode format="gif">10</iconCode>
             <pop units="%"></pop>
-            <textSummary>A mix of sun and cloud</textSummary>
+            <textSummary>Cloudy</textSummary>
          </abbreviatedForecast>
          <temperatures>
-            <textSummary>High minus 9.</textSummary>
-            <temperature unitType="metric" units="C" class="high">-9</temperature>
+            <textSummary>High minus 8.</textSummary>
+            <temperature unitType="metric" units="C" class="high">-8</temperature>
          </temperatures>
          <winds/>
          <precipitation>
@@ -387,12 +347,12 @@
             <precipType start="" end=""/>
          </precipitation>
          <windChill/>
-         <relativeHumidity units="%">85</relativeHumidity>
+         <relativeHumidity units="%">90</relativeHumidity>
          <humidex/>
       </forecast>
       <forecast>
          <period textForecastName="Tuesday night">Tuesday night</period>
-         <textSummary>Cloudy periods. Low minus 14.</textSummary>
+         <textSummary>Cloudy periods. Low minus 15.</textSummary>
          <cloudPrecip>
             <textSummary>Cloudy periods.</textSummary>
          </cloudPrecip>
@@ -402,8 +362,8 @@
             <textSummary>Cloudy periods</textSummary>
          </abbreviatedForecast>
          <temperatures>
-            <textSummary>Low minus 14.</textSummary>
-            <temperature unitType="metric" units="C" class="low">-14</temperature>
+            <textSummary>Low minus 15.</textSummary>
+            <temperature unitType="metric" units="C" class="low">-15</temperature>
          </temperatures>
          <winds/>
          <precipitation>
@@ -416,7 +376,7 @@
       </forecast>
       <forecast>
          <period textForecastName="Wednesday">Wednesday</period>
-         <textSummary>A mix of sun and cloud. High minus 8.</textSummary>
+         <textSummary>A mix of sun and cloud. High minus 10.</textSummary>
          <cloudPrecip>
             <textSummary>A mix of sun and cloud.</textSummary>
          </cloudPrecip>
@@ -426,8 +386,56 @@
             <textSummary>A mix of sun and cloud</textSummary>
          </abbreviatedForecast>
          <temperatures>
-            <textSummary>High minus 8.</textSummary>
-            <temperature unitType="metric" units="C" class="high">-8</temperature>
+            <textSummary>High minus 10.</textSummary>
+            <temperature unitType="metric" units="C" class="high">-10</temperature>
+         </temperatures>
+         <winds/>
+         <precipitation>
+            <textSummary/>
+            <precipType start="" end=""/>
+         </precipitation>
+         <windChill/>
+         <relativeHumidity units="%">100</relativeHumidity>
+         <humidex/>
+      </forecast>
+      <forecast>
+         <period textForecastName="Wednesday night">Wednesday night</period>
+         <textSummary>Cloudy periods. Low minus 13.</textSummary>
+         <cloudPrecip>
+            <textSummary>Cloudy periods.</textSummary>
+         </cloudPrecip>
+         <abbreviatedForecast>
+            <iconCode format="gif">32</iconCode>
+            <pop units="%"></pop>
+            <textSummary>Cloudy periods</textSummary>
+         </abbreviatedForecast>
+         <temperatures>
+            <textSummary>Low minus 13.</textSummary>
+            <temperature unitType="metric" units="C" class="low">-13</temperature>
+         </temperatures>
+         <winds/>
+         <precipitation>
+            <textSummary/>
+            <precipType start="" end=""/>
+         </precipitation>
+         <windChill/>
+         <relativeHumidity units="%">100</relativeHumidity>
+         <humidex/>
+      </forecast>
+      <forecast>
+         <period textForecastName="Thursday">Thursday</period>
+         <textSummary>A mix of sun and cloud. High minus 10.</textSummary>
+         <cloudPrecip>
+            <textSummary>A mix of sun and cloud.</textSummary>
+         </cloudPrecip>
+         <abbreviatedForecast>
+            <iconCode format="gif">02</iconCode>
+            <pop units="%"></pop>
+            <textSummary>A mix of sun and cloud</textSummary>
+         </abbreviatedForecast>
+         <temperatures>
+            <textSummary>High minus 10.</textSummary>
+            <temperature unitType="metric" units="C" class="high">-10</temperature>
          </temperatures>
          <winds/>
          <precipitation>
@@ -441,310 +449,24 @@
    </forecastGroup>
    <hourlyForecastGroup>
       <dateTime name="forecastIssue" zone="UTC" UTCOffset="0">
-         <year>2026</year>
-         <month name="December">12</month>
-         <day name="Thursday">31</day>
-         <hour>22</hour>
-         <minute>00</minute>
-         <timeStamp>20261231220000</timeStamp>
-         <textSummary>Thursday December 31, 2026 at 22:00 UTC</textSummary>
+         <year>2027</year>
+         <month name="January">01</month>
+         <day name="Saturday">02</day>
+         <hour>00</hour>
+         <minute>20</minute>
+         <timeStamp>20270102002000</timeStamp>
+         <textSummary>Saturday January 02, 2027 at 00:20 UTC</textSummary>
       </dateTime>
       <dateTime name="forecastIssue" zone="ABT" UTCOffset="-6">
-         <year>2026</year>
-         <month name="December">12</month>
-         <day name="Thursday">31</day>
-         <hour>16</hour>
-         <minute>00</minute>
-         <timeStamp>20261231160000</timeStamp>
-         <textSummary>Thursday December 31, 2026 at 16:00 ABT</textSummary>
+         <year>2027</year>
+         <month name="January">01</month>
+         <day name="Friday">01</day>
+         <hour>18</hour>
+         <minute>20</minute>
+         <timeStamp>20270101182000</timeStamp>
+         <textSummary>Friday January 01, 2027 at 18:20 ABT</textSummary>
       </dateTime>
-      <hourlyForecast dateTimeUTC="202701010200">
-         <condition>Mainly cloudy</condition>
-         <iconCode format="png">33</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="Low" units="%">20</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="North">N</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701010300">
-         <condition>Mainly cloudy</condition>
-         <iconCode format="png">33</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="Low" units="%">20</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="North">N</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701010400">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="North">N</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701010500">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="North">N</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701010600">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="West">W</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701010700">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="West">W</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701010800">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-8</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-14</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="West">W</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701010900">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-8</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-14</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="West">W</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701011000">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-8</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-14</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="West">W</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701011100">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="West">W</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701011200">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="West">W</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701011300">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="West">W</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701011400">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-8</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-14</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="West">W</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701011500">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-8</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-14</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="West">W</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701011600">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-8</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-14</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="West">W</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701011700">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="West">W</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701011800">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="West">W</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701011900">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="West">W</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701012000">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="West">W</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701012100">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="Southwest">SW</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701012200">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="Southwest">SW</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701012300">
-         <condition>Snow at times heavy</condition>
-         <iconCode format="png">18</iconCode>
-         <temperature unitType="metric" units="C">-7</temperature>
-         <lop category="High" units="%">80</lop>
-         <windChill unitType="metric">-13</windChill>
-         <humidex unitType="metric"/>
-         <wind>
-            <speed unitType="metric" units="km/h">15</speed>
-            <direction windDirFull="Southwest">SW</direction>
-            <gust unitType="metric" units="km/h"/>
-         </wind>
-      </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701020000">
+      <hourlyForecast dateTimeUTC="202701020200">
          <condition>Periods of snow</condition>
          <iconCode format="png">16</iconCode>
          <temperature unitType="metric" units="C">-7</temperature>
@@ -757,7 +479,7 @@
             <gust unitType="metric" units="km/h"/>
          </wind>
       </hourlyForecast>
-      <hourlyForecast dateTimeUTC="202701020100">
+      <hourlyForecast dateTimeUTC="202701020300">
          <condition>Periods of snow</condition>
          <iconCode format="png">16</iconCode>
          <temperature unitType="metric" units="C">-7</temperature>
@@ -767,13 +489,299 @@
          <wind>
             <speed unitType="metric" units="km/h">15</speed>
             <direction windDirFull="Southwest">SW</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701020400">
+         <condition>Periods of snow</condition>
+         <iconCode format="png">16</iconCode>
+         <temperature unitType="metric" units="C">-8</temperature>
+         <lop category="High" units="%">80</lop>
+         <windChill unitType="metric">-14</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southwest">SW</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701020500">
+         <condition>Periods of snow</condition>
+         <iconCode format="png">16</iconCode>
+         <temperature unitType="metric" units="C">-8</temperature>
+         <lop category="High" units="%">80</lop>
+         <windChill unitType="metric">-15</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southwest">SW</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701020600">
+         <condition>Periods of snow</condition>
+         <iconCode format="png">16</iconCode>
+         <temperature unitType="metric" units="C">-9</temperature>
+         <lop category="High" units="%">80</lop>
+         <windChill unitType="metric">-16</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southwest">SW</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701020700">
+         <condition>Periods of snow</condition>
+         <iconCode format="png">16</iconCode>
+         <temperature unitType="metric" units="C">-9</temperature>
+         <lop category="High" units="%">80</lop>
+         <windChill unitType="metric">-16</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southwest">SW</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701020800">
+         <condition>Periods of snow</condition>
+         <iconCode format="png">16</iconCode>
+         <temperature unitType="metric" units="C">-10</temperature>
+         <lop category="High" units="%">80</lop>
+         <windChill unitType="metric">-16</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southwest">SW</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701020900">
+         <condition>Periods of snow</condition>
+         <iconCode format="png">16</iconCode>
+         <temperature unitType="metric" units="C">-10</temperature>
+         <lop category="High" units="%">80</lop>
+         <windChill unitType="metric">-17</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southwest">SW</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701021000">
+         <condition>Mainly cloudy</condition>
+         <iconCode format="png">33</iconCode>
+         <temperature unitType="metric" units="C">-10</temperature>
+         <lop category="Low" units="%">10</lop>
+         <windChill unitType="metric">-17</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southwest">SW</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701021100">
+         <condition>Partly cloudy</condition>
+         <iconCode format="png">32</iconCode>
+         <temperature unitType="metric" units="C">-11</temperature>
+         <lop category="Low" units="%">10</lop>
+         <windChill unitType="metric">-18</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southwest">SW</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701021200">
+         <condition>Partly cloudy</condition>
+         <iconCode format="png">32</iconCode>
+         <temperature unitType="metric" units="C">-11</temperature>
+         <lop category="Nil" units="%">0</lop>
+         <windChill unitType="metric">-18</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southeast">SE</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701021300">
+         <condition>Partly cloudy</condition>
+         <iconCode format="png">32</iconCode>
+         <temperature unitType="metric" units="C">-11</temperature>
+         <lop category="Nil" units="%">0</lop>
+         <windChill unitType="metric">-18</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southeast">SE</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701021400">
+         <condition>Clear</condition>
+         <iconCode format="png">30</iconCode>
+         <temperature unitType="metric" units="C">-11</temperature>
+         <lop category="Nil" units="%">0</lop>
+         <windChill unitType="metric">-18</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southeast">SE</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701021500">
+         <condition>Clear</condition>
+         <iconCode format="png">30</iconCode>
+         <temperature unitType="metric" units="C">-11</temperature>
+         <lop category="Nil" units="%">0</lop>
+         <windChill unitType="metric">-18</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southeast">SE</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701021600">
+         <condition>Sunny</condition>
+         <iconCode format="png">00</iconCode>
+         <temperature unitType="metric" units="C">-10</temperature>
+         <lop category="Nil" units="%">0</lop>
+         <windChill unitType="metric">-17</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southeast">SE</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701021700">
+         <condition>Sunny</condition>
+         <iconCode format="png">00</iconCode>
+         <temperature unitType="metric" units="C">-9</temperature>
+         <lop category="Nil" units="%">0</lop>
+         <windChill unitType="metric">-16</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southeast">SE</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701021800">
+         <condition>Sunny</condition>
+         <iconCode format="png">00</iconCode>
+         <temperature unitType="metric" units="C">-8</temperature>
+         <lop category="Nil" units="%">0</lop>
+         <windChill unitType="metric">-14</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southeast">SE</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701021900">
+         <condition>Sunny</condition>
+         <iconCode format="png">00</iconCode>
+         <temperature unitType="metric" units="C">-7</temperature>
+         <lop category="Nil" units="%">0</lop>
+         <windChill unitType="metric">-13</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southeast">SE</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701022000">
+         <condition>Sunny</condition>
+         <iconCode format="png">00</iconCode>
+         <temperature unitType="metric" units="C">-6</temperature>
+         <lop category="Nil" units="%">0</lop>
+         <windChill unitType="metric">-12</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southeast">SE</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701022100">
+         <condition>Mainly sunny</condition>
+         <iconCode format="png">01</iconCode>
+         <temperature unitType="metric" units="C">-5</temperature>
+         <lop category="Nil" units="%">0</lop>
+         <windChill unitType="metric">-11</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southeast">SE</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701022200">
+         <condition>Mainly sunny</condition>
+         <iconCode format="png">01</iconCode>
+         <temperature unitType="metric" units="C">-6</temperature>
+         <lop category="Nil" units="%">0</lop>
+         <windChill unitType="metric">-11</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southeast">SE</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701022300">
+         <condition>Partly cloudy</condition>
+         <iconCode format="png">32</iconCode>
+         <temperature unitType="metric" units="C">-6</temperature>
+         <lop category="Nil" units="%">0</lop>
+         <windChill unitType="metric">-12</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southeast">SE</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701030000">
+         <condition>Partly cloudy</condition>
+         <iconCode format="png">32</iconCode>
+         <temperature unitType="metric" units="C">-7</temperature>
+         <lop category="Nil" units="%">0</lop>
+         <windChill unitType="metric">-13</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southeast">SE</direction>
+            <gust unitType="metric" units="km/h"/>
+         </wind>
+      </hourlyForecast>
+      <hourlyForecast dateTimeUTC="202701030100">
+         <condition>Partly cloudy</condition>
+         <iconCode format="png">32</iconCode>
+         <temperature unitType="metric" units="C">-8</temperature>
+         <lop category="Nil" units="%">0</lop>
+         <windChill unitType="metric">-14</windChill>
+         <humidex unitType="metric"/>
+         <wind>
+            <speed unitType="metric" units="km/h">15</speed>
+            <direction windDirFull="Southeast">SE</direction>
             <gust unitType="metric" units="km/h"/>
          </wind>
       </hourlyForecast>
    </hourlyForecastGroup>
    <yesterdayConditions>
-      <temperature units="C" qaValue="100" class="high">-8.81</temperature>
-      <temperature units="C" qaValue="100" class="low">-13.53</temperature>
+      <temperature units="C" qaValue="100" class="high">-7.09</temperature>
+      <temperature units="C" qaValue="100" class="low">-12.59</temperature>
       <precip units="mm" qaValue="100" trace="false">0</precip>
    </yesterdayConditions>
    <riseSet>
@@ -781,38 +789,38 @@
       <dateTime name="sunrise" zone="UTC" UTCOffset="0">
          <year>2027</year>
          <month name="January">01</month>
-         <day name="Friday">01</day>
+         <day name="Saturday">02</day>
          <hour>16</hour>
          <minute>05</minute>
-         <timeStamp>20270101160500</timeStamp>
-         <textSummary>Friday January 01, 2027 at 16:05 UTC</textSummary>
+         <timeStamp>20270102160500</timeStamp>
+         <textSummary>Saturday January 02, 2027 at 16:05 UTC</textSummary>
       </dateTime>
       <dateTime name="sunrise" zone="ABT" UTCOffset="-6">
-         <year>2026</year>
-         <month name="December">12</month>
-         <day name="Thursday">31</day>
+         <year>2027</year>
+         <month name="January">01</month>
+         <day name="Friday">01</day>
          <hour>10</hour>
          <minute>05</minute>
-         <timeStamp>20261231100500</timeStamp>
-         <textSummary>Thursday December 31, 2026 at 10:05 ABT</textSummary>
+         <timeStamp>20270101100500</timeStamp>
+         <textSummary>Friday January 01, 2027 at 10:05 ABT</textSummary>
       </dateTime>
       <dateTime name="sunset" zone="UTC" UTCOffset="0">
          <year>2027</year>
          <month name="January">01</month>
-         <day name="Friday">01</day>
+         <day name="Saturday">02</day>
          <hour>22</hour>
-         <minute>56</minute>
-         <timeStamp>20270101225600</timeStamp>
-         <textSummary>Friday January 01, 2027 at 22:56 UTC</textSummary>
+         <minute>57</minute>
+         <timeStamp>20270102225700</timeStamp>
+         <textSummary>Saturday January 02, 2027 at 22:57 UTC</textSummary>
       </dateTime>
       <dateTime name="sunset" zone="ABT" UTCOffset="-6">
-         <year>2026</year>
-         <month name="December">12</month>
-         <day name="Thursday">31</day>
+         <year>2027</year>
+         <month name="January">01</month>
+         <day name="Friday">01</day>
          <hour>16</hour>
-         <minute>54</minute>
-         <timeStamp>20261231165400</timeStamp>
-         <textSummary>Thursday December 31, 2026 at 16:54 ABT</textSummary>
+         <minute>56</minute>
+         <timeStamp>20270101165600</timeStamp>
+         <textSummary>Friday January 01, 2027 at 16:56 ABT</textSummary>
       </dateTime>
    </riseSet>
 </siteData>
